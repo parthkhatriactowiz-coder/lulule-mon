@@ -13,9 +13,6 @@ products = read_json_file(
 
 product_data = []
 
-total_variants = len(products.get("hasVariant", []))
-print(f"Total Variants: {total_variants}")
-
 for product in products.get("hasVariant", []):
     product_info = {}
 
