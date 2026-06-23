@@ -33,6 +33,7 @@ for product in products.get("hasVariant", []):
         product_price = offer.get("price", 0.0)
         if product_price:
             product_info["price"] = product_price
+            break  # Exit the loop after finding the first valid price
 
     product_data.append(product_info)
 
