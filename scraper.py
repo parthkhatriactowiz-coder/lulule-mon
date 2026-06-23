@@ -20,6 +20,10 @@ for product in products.get("hasVariant", []):
     product_url = product.get("url", "")
     product_info["url"] = product_url
 
+    # These belong to get PRODUCT IMAGE
+    product_image = product.get("image", "")
+    product_info["main_image"] = product_image
+
     # These belong to get PRODUCT ID
     product_id = product.get("sku", "")
     product_info["id"] = product_id
@@ -29,11 +33,15 @@ for product in products.get("hasVariant", []):
     product_info["name"] = product_name
 
     # These Loop belongs to PRICE LOOP
-    for offer in product.get("offers"):
+    for offer in product.get("offers", []):
+        other_product_image = offer.get("image", "")
+        product_info["other_image"] = other_product_image
+
         product_price = offer.get("price", 0.0)
+
         if product_price:
             product_info["price"] = product_price
-            break  # Exit the loop after finding the first valid price
+            break
 
     product_data.append(product_info)
 

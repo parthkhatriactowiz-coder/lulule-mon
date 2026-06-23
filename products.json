@@ -1,288 +1,360 @@
 [
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=3151&sz=S",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "id": "158551049",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered White - S",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "price": "58.00",
         "color": "Heathered White",
         "size": "S"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=3151&sz=XL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "id": "158551050",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered White - XL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "price": "58.00",
         "color": "Heathered White",
         "size": "XL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=3151&sz=M",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "id": "158551048",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered White - M",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "price": "58.00",
         "color": "Heathered White",
         "size": "M"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=3151&sz=L",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "id": "158551047",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered White - L",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "price": "58.00",
         "color": "Heathered White",
         "size": "L"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=3151&sz=XS",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "id": "158551051",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered White - XS",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "price": "58.00",
         "color": "Heathered White",
         "size": "XS"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=3151&sz=XXL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "id": "158551052",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered White - XXL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_3151_1",
         "price": "58.00",
         "color": "Heathered White",
         "size": "XXL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=0001&sz=XS",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "id": "158643532",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Black - XS",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "price": "58.00",
         "color": "Black",
         "size": "XS"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=33454&sz=XXL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "id": "158643539",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Light Ivory - XXL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "price": "58.00",
         "color": "Light Ivory",
         "size": "XXL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=33454&sz=L",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "id": "158643534",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Light Ivory - L",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "price": "58.00",
         "color": "Light Ivory",
         "size": "L"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=33454&sz=S",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "id": "158643536",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Light Ivory - S",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "price": "58.00",
         "color": "Light Ivory",
         "size": "S"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=33454&sz=XL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "id": "158643537",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Light Ivory - XL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "price": "58.00",
         "color": "Light Ivory",
         "size": "XL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=33454&sz=XS",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "id": "158643538",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Light Ivory - XS",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "price": "58.00",
         "color": "Light Ivory",
         "size": "XS"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=1966&sz=M",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "id": "158551042",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered Black - M",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "price": "58.00",
         "color": "Heathered Black",
         "size": "M"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=1966&sz=L",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "id": "158551041",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered Black - L",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "price": "58.00",
         "color": "Heathered Black",
         "size": "L"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=1966&sz=S",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "id": "158551043",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered Black - S",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "price": "58.00",
         "color": "Heathered Black",
         "size": "S"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=1966&sz=XXL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "id": "158551046",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered Black - XXL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "price": "58.00",
         "color": "Heathered Black",
         "size": "XXL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=1966&sz=XS",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "id": "158551045",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered Black - XS",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "price": "58.00",
         "color": "Heathered Black",
         "size": "XS"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=1966&sz=XL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "id": "158551044",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Heathered Black - XL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GCCS_1966_1",
         "price": "58.00",
         "color": "Heathered Black",
         "size": "XL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=0001&sz=S",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "id": "158643530",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Black - S",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "price": "58.00",
         "color": "Black",
         "size": "S"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=0001&sz=XL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "id": "158643531",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Black - XL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "price": "58.00",
         "color": "Black",
         "size": "XL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=0001&sz=XXL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "id": "158643533",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Black - XXL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "price": "58.00",
         "color": "Black",
         "size": "XXL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=0001&sz=L",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "id": "158643528",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Black - L",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "price": "58.00",
         "color": "Black",
         "size": "L"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=33454&sz=M",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "id": "158643535",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Light Ivory - M",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_033454_1",
         "price": "58.00",
         "color": "Light Ivory",
         "size": "M"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=0001&sz=M",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "id": "158643529",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Black - M",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_0001_1",
         "price": "58.00",
         "color": "Black",
         "size": "M"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=17583&sz=L",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "id": "158924553",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Jet Set Blue - L",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "price": "58.00",
         "color": "Jet Set Blue",
         "size": "L"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=17583&sz=M",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "id": "158924557",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Jet Set Blue - M",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "price": "58.00",
         "color": "Jet Set Blue",
         "size": "M"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=17583&sz=XL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "id": "158924567",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Jet Set Blue - XL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "price": "58.00",
         "color": "Jet Set Blue",
         "size": "XL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=17583&sz=XS",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "id": "158924572",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Jet Set Blue - XS",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "price": "58.00",
         "color": "Jet Set Blue",
         "size": "XS"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=17583&sz=XXL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "id": "158924577",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Jet Set Blue - XXL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "price": "58.00",
         "color": "Jet Set Blue",
         "size": "XXL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=17583&sz=S",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "id": "158924561",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Jet Set Blue - S",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_017583_1",
         "price": "58.00",
         "color": "Jet Set Blue",
         "size": "S"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=68839&sz=XL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "id": "158924597",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Starch Blue - XL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "price": "58.00",
         "color": "Starch Blue",
         "size": "XL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=68839&sz=M",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "id": "158924587",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Starch Blue - M",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "price": "58.00",
         "color": "Starch Blue",
         "size": "M"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=68839&sz=XS",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "id": "158924604",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Starch Blue - XS",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "price": "58.00",
         "color": "Starch Blue",
         "size": "XS"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=68839&sz=XXL",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "id": "158924610",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Starch Blue - XXL",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "price": "58.00",
         "color": "Starch Blue",
         "size": "XXL"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=68839&sz=S",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "id": "158924592",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Starch Blue - S",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "price": "58.00",
         "color": "Starch Blue",
         "size": "S"
     },
     {
         "url": "https://shop.lululemon.com/p/men-ss-tops/Mile-Maker-Mesh-Short-Sleeve-T-Shirt/_/prod20004699?color=68839&sz=L",
+        "main_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "id": "158924582",
         "name": "Mile Maker Mesh Short-Sleeve T-Shirt - Starch Blue - L",
+        "other_image": "https://images.lululemon.com/is/image/lululemon/LM3GSOS_068839_1",
         "price": "58.00",
         "color": "Starch Blue",
         "size": "L"
